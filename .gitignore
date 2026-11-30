@@ -13,3 +13,7 @@ test-results/
 temp/squads/
 .claude/settings.local.json
 dashboards/test-results/
+
+# Perfil de navegador e logs do Playwright MCP (privados, nunca no git)
+_opensquad/config/_opensquad/_browser_profile/
+.playwright-mcp/
